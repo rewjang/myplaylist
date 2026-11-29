@@ -1,0 +1,50 @@
+
+{
+   "name": "The Rules (2026) กฎหลังเที่ยงคืน",
+   "author": "The Rules (2026) กฎหลังเที่ยงคืน",
+   "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg",
+   "stations": [
+     { 
+       "name": "EP1",
+       "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg",  
+       "url": "https://www.123-hdc.com/the-rules",
+       "playInNatPlayer": "true" 
+      }, 
+
+     { 
+       "name": "EP2",
+       "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg", 
+       "url": "https://www.123-hdc.com/the-rules-ep-2",
+       "playInNatPlayer": "true" 
+      }, 
+
+      { 
+       "name": "EP3",
+       "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg", 
+       "url": "https://www.123-hdc.com/the-rules-ep-3",
+       "playInNatPlayer": "true" 
+      }, 
+
+      { 
+       "name": "EP4",
+       "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg", 
+       "url": "https://www.123-hdc.com/the-rules-ep-4",
+       "playInNatPlayer": "true" 
+      }, 
+
+      { 
+       "name": "EP5",
+       "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg", 
+       "url": "https://www.123-hdc.com/the-rules-ep-5",
+       "playInNatPlayer": "true" 
+      }, 
+
+     { 
+       "name": "EP6",
+       "image": "https://www.123-hdc.com/wp-content/uploads/2026/10/The-Rules-2026-%E0%B8%81%E0%B8%8E%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%84%E0%B8%B7%E0%B8%99-300x450.jpg", 
+       "url": "https://www.123-hdc.com/the-rules-ep-6",
+       "playInNatPlayer": "true" 
+      }, 
+
+    ]
+}
